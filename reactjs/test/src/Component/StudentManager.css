@@ -1,0 +1,219 @@
+/* Container tổng thể */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===================== Bảng danh sách ===================== */
+.student-list {
+  flex: 1.2;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.student-list:hover {
+  transform: translateY(-2px);
+}
+
+/* Tiêu đề bảng */
+.student-list h2 {
+  margin-bottom: 15px;
+  color: #1976d2;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid #1976d2;
+  padding-bottom: 8px;
+}
+
+/* Bảng */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  text-align: center;
+}
+
+.table th {
+  background: linear-gradient(90deg, #1976d2, #2196f3);
+  color: #fff;
+  font-weight: 600;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table tr:hover {
+  background-color: #f1f7ff;
+  transition: background 0.3s;
+}
+
+/* ===================== Form ===================== */
+.student-form {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.student-form h2 {
+  margin-bottom: 15px;
+  color: #388e3c;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid #388e3c;
+  padding-bottom: 8px;
+}
+
+/* Nhãn + Input */
+.student-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.student-form input,
+.student-form select,
+.student-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.student-form input:focus,
+.student-form select:focus,
+.student-form textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.3);
+}
+
+/* ===================== Button ===================== */
+button {
+  padding: 8px 16px;
+  margin: 4px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+button.view {
+  background: #f44336;
+  color: white;
+}
+
+button.view:hover {
+  background: #d32f2f;
+}
+
+button.edit {
+  background: #ff9800;
+  color: white;
+}
+
+button.edit:hover {
+  background: #ef6c00;
+}
+
+button.create {
+  background: #1976d2;
+  color: white;
+  width: 100%;
+}
+
+button.create:hover {
+  background: #0d47a1;
+}
+/* ===================== FORM: Thêm thông tin sinh viên ===================== */
+.student-form {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.student-form:hover {
+  transform: translateY(-2px);
+}
+
+/* Tiêu đề form */
+.student-form h2 {
+  margin-bottom: 15px;
+  color: #388e3c;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 2px solid #388e3c;
+  padding-bottom: 8px;
+}
+
+/* Nhóm input */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.student-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.student-form input,
+.student-form select,
+.student-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.student-form input:focus,
+.student-form select:focus,
+.student-form textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(25, 118, 210, 0.3);
+}
+
+/* Button Create */
+button.create {
+  background: linear-gradient(90deg, #1976d2, #2196f3);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button.create:hover {
+  background: linear-gradient(90deg, #0d47a1, #1976d2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
+}
